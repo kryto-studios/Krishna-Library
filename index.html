@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<meta name="theme-color" content="#00008B"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="description" content="Krishna Library – Bengali Chowk & Namnakala. Premium study spaces in the heart of the city."/>
+<title>Krishna Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══════════════ PUBLIC LANDING ══════════════ -->
+<div id="page-landing">
+  <header class="land-header">
+    <div class="land-header-inner">
+      <div class="land-logo">
+        <span class="logo-icon">📚</span>
+        <div>
+          <div class="logo-name">Krishna Library</div>
+          <div class="logo-tagline">Your Gateway to Success</div>
+        </div>
+      </div>
+      <button class="btn btn-accent" onclick="showPage('page-login')">Staff Login →</button>
+    </div>
+  </header>
+
+  <section class="land-hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">📍 Two Premium Locations</div>
+      <h1 class="hero-title">Where Focus<br/><span class="grad-text">Meets Excellence</span></h1>
+      <p class="hero-sub">Premium study environment with world-class amenities at both our branches. Your success story starts here.</p>
+      <div class="hero-btns">
+        <a href="#branches" class="btn btn-primary btn-lg">Explore Branches</a>
+        <a href="#pricing" class="btn btn-ghost btn-lg">View Plans</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hstat-num">300+</span><span class="hstat-lbl">Seats</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num">2</span><span class="hstat-lbl">Branches</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num">15h</span><span class="hstat-lbl">Daily Open</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="land-section" id="branches">
+    <div class="section-inner">
+      <div class="section-label">Our Locations</div>
+      <h2 class="section-title">Two Premium Branches</h2>
+      <div class="grid-2">
+        <div class="branch-card">
+          <div class="branch-icon">🏛️</div>
+          <h3>Bengali Chowk</h3>
+          <p class="branch-addr">📍 Bengali Chowk, Main Road, City</p>
+          <p class="branch-addr">📞 +91 98765 43210</p>
+          <div class="branch-tags"><span class="tag">150 Seats</span><span class="tag">AC</span><span class="tag">Wi-Fi</span></div>
+          <div class="branch-time">⏰ Open 7:00 AM – 10:00 PM</div>
+        </div>
+        <div class="branch-card">
+          <div class="branch-icon">🏫</div>
+          <h3>Namnakala</h3>
+          <p class="branch-addr">📍 Namnakala Square, East Block</p>
+          <p class="branch-addr">📞 +91 98765 43211</p>
+          <div class="branch-tags"><span class="tag">150 Seats</span><span class="tag">AC</span><span class="tag">Wi-Fi</span></div>
+          <div class="branch-time">⏰ Open 7:00 AM – 10:00 PM</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="land-section alt-bg">
+    <div class="section-inner">
+      <div class="section-label">Amenities</div>
+      <h2 class="section-title">Everything You Need</h2>
+      <div class="amenity-grid">
+        <div class="amenity-card"><div class="amenity-icon">📶</div><div class="amenity-name">High-Speed Wi-Fi</div><div class="amenity-desc">Unlimited browsing for research &amp; study</div></div>
+        <div class="amenity-card"><div class="amenity-icon">❄️</div><div class="amenity-name">Air Conditioned</div><div class="amenity-desc">Comfortable temperature all year round</div></div>
+        <div class="amenity-card"><div class="amenity-icon">🔇</div><div class="amenity-name">Silence Zone</div><div class="amenity-desc">Strictly maintained quiet environment</div></div>
+        <div class="amenity-card"><div class="amenity-icon">📹</div><div class="amenity-name">CCTV Security</div><div class="amenity-desc">24×7 surveillance for your safety</div></div>
+        <div class="amenity-card"><div class="amenity-icon">💧</div><div class="amenity-name">Purified Water</div><div class="amenity-desc">RO purified water available free</div></div>
+        <div class="amenity-card"><div class="amenity-icon">💡</div><div class="amenity-name">Power Backup</div><div class="amenity-desc">Uninterrupted power supply always</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="land-section" id="pricing">
+    <div class="section-inner">
+      <div class="section-label">Pricing Plans</div>
+      <h2 class="section-title">Simple, Transparent Pricing</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="plan-name">Half Shift</div>
+          <div class="plan-price">₹600<span>/month</span></div>
+          <div class="plan-time">Choose Morning OR Evening</div>
+          <ul class="plan-features">
+            <li>✅ Morning: 7 AM – 3 PM</li>
+            <li>✅ Evening: 3 PM – 10 PM</li>
+            <li>✅ Fixed dedicated seat</li>
+            <li>✅ All amenities included</li>
+            <li>✅ 30-day validity</li>
+          </ul>
+          <button class="btn btn-primary w-full" onclick="showPage('page-login')">Get Started</button>
+        </div>
+        <div class="pricing-card featured">
+          <div class="plan-badge">Most Popular</div>
+          <div class="plan-name">Full Day</div>
+          <div class="plan-price">₹1000<span>/month</span></div>
+          <div class="plan-time">7 AM – 10 PM (15 Hours)</div>
+          <ul class="plan-features">
+            <li>✅ Full 15-hour access</li>
+            <li>✅ Morning + Evening both</li>
+            <li>✅ Premium seat selection</li>
+            <li>✅ All amenities included</li>
+            <li>✅ 30-day validity</li>
+          </ul>
+          <button class="btn btn-accent w-full" onclick="showPage('page-login')">Get Started</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="land-footer">
+    <div class="section-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">📚 Krishna Library</div>
+          <p style="color:var(--text-muted);font-size:13px;margin-top:8px;">Empowering students with the perfect study environment since 2020.</p>
+        </div>
+        <div>
+          <div class="footer-heading">Bengali Chowk</div>
+          <p class="footer-info">📍 Bengali Chowk, Main Road</p>
+          <p class="footer-info">📞 +91 98765 43210</p>
+          <p class="footer-info">⏰ 7 AM – 10 PM</p>
+        </div>
+        <div>
+          <div class="footer-heading">Namnakala</div>
+          <p class="footer-info">📍 Namnakala Square, East Block</p>
+          <p class="footer-info">📞 +91 98765 43211</p>
+          <p class="footer-info">⏰ 7 AM – 10 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Krishna Library. All rights reserved.</div>
+    </div>
+  </footer>
+</div>
+
+<!-- ══════════════ LOGIN PAGE ══════════════ -->
+<div id="page-login" class="hidden">
+  <div class="login-bg">
+    <div class="login-card">
+      <button class="btn btn-ghost btn-sm back-btn" onclick="showPage('page-landing')">← Back</button>
+      <div class="login-logo">📚</div>
+      <h2 class="login-title">Staff Login</h2>
+      <p class="login-sub">Krishna Library Management System</p>
+      <div id="login-error" class="login-error hidden">Invalid credentials. Please try again.</div>
+      <div class="form-group">
+        <label class="form-label">Username</label>
+        <input type="text" id="inp-user" class="form-input" placeholder="Enter username"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <input type="password" id="inp-pass" class="form-input" placeholder="Enter password" onkeydown="if(event.key==='Enter')doLogin()"/>
+      </div>
+      <button class="btn btn-primary w-full btn-lg" onclick="doLogin()">Login to Dashboard</button>
+      <div class="login-hints">
+        <div class="hint-title">Demo Credentials</div>
+        <div class="hint-row"><span class="hint-role admin-role">Admin</span><code>admin / admin@krishna</code></div>
+        <div class="hint-row"><span class="hint-role bc-role">Bengali Chowk</span><code>bengali / staff@bc</code></div>
+        <div class="hint-row"><span class="hint-role nk-role">Namnakala</span><code>namna / staff@nk</code></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ APP SHELL ══════════════ -->
+<div id="app-shell" class="hidden">
+  <!-- Sidebar Overlay (mobile) -->
+  <div id="sidebar-overlay" class="sidebar-overlay" onclick="closeSidebar()"></div>
+
+  <!-- Sidebar -->
+  <nav id="sidebar">
+    <div class="sidebar-top">
+      <div class="sidebar-logo-area">
+        <span style="font-size:24px;">📚</span>
+        <div>
+          <div class="sl-name">Krishna Library</div>
+          <div class="sl-role" id="sl-role-label">Admin Panel</div>
+        </div>
+      </div>
+      <div class="sidebar-branch-pill" id="sb-branch-pill"></div>
+    </div>
+    <nav class="sidebar-nav" id="sidebar-nav"></nav>
+    <div class="sidebar-bottom">
+      <button class="btn btn-ghost w-full" onclick="doLogout()" style="justify-content:flex-start;gap:10px;color:var(--accent);">🚪 Logout</button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="app-main">
+    <div class="app-topbar">
+      <button class="btn btn-icon hamburger" onclick="openSidebar()">☰</button>
+      <div class="topbar-title" id="topbar-title">Dashboard</div>
+      <div class="topbar-user" id="topbar-user"></div>
+    </div>
+    <div class="app-content" id="app-content">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+
+  <!-- Bottom Nav (mobile only) -->
+  <nav class="bottom-nav" id="bottom-nav"></nav>
+</div>
+
+<!-- ══════════════ MODAL ══════════════ -->
+<div id="modal-root" class="modal-root hidden">
+  <div class="modal-backdrop" onclick="closeModal()"></div>
+  <div class="modal-box" id="modal-box"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
